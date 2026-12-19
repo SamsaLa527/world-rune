@@ -1,0 +1,4 @@
+interface:
+  display_name: "世界观符 · 一图多参"
+  short_description: "从一句创意生成单张世界观设定板的完整生图提示词和配套视频提示词"
+  default_prompt: "用 $world-rune 把我的故事做成一张世界观符，给我可直接复制的生图提示词和配套图生视频提示词。"
